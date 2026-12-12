@@ -33,3 +33,9 @@ vim.api.nvim_create_autocmd({ "BufWritePre" }, {
         vim.lsp.buf.format()
     end
 })
+
+-- set hidden for dir buffer
+vim.api.nvim_create_autocmd({ "FileType" }, {
+    pattern = 'directory',
+    command = 'setlocal bufhidden=delete'
+})

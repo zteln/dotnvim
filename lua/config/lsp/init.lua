@@ -69,3 +69,4 @@ vim.diagnostic.config({
 })
 
 require('config.lsp.expert')
+require('config.lsp.zls')
